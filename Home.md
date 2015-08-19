@@ -1,1 +1,5 @@
-Welcome to the notes wiki!
+Some commit format I will use in the future :
+
+* `New:`
+* `Update:`
+* `Fix:`
