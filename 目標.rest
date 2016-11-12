@@ -54,3 +54,66 @@ Downloader Framework
     - Mega
         + https://github.com/megous/megatools
         + https://github.com/t3rm1n4l/megacmd
+    - Google Drive
+        + https://github.com/odeke-em/drive
+
+
+
+regex 的 Python 整合
+========================================
+
+包裝成 Python Standard Library 內 re module 的樣子，
+並和 CPython 原生的 re module 做效能比較，
+並寫明沒有實做的功能
+
+
+
+使用 Rust 撰寫 Neovim plugin (neovim/rust-client)
+=================================================
+
+參考：
+
+* https://github.com/neovim/python-client
+    - 以此完整度及方便度為目標
+
+
+分析並整理以下實做：
+
+* https://github.com/oakes/neovim-rs
+* https://github.com/daa84/neovim-lib
+
+
+
+Neovim 的 Rust 開發工具包
+=================================================
+
+參考：
+
+* https://github.com/zchee/nvim-go
+* https://github.com/fatih/vim-go
+
+
+相關專案：
+
+* https://github.com/phildawes/racer
+
+
+
+執行檔 ABI 改變監控（Cargo Plugin）
+=================================================
+
+參考：
+
+* https://lvc.github.io/abi-compliance-checker/
+* https://abi-laboratory.pro/index.php?view=upstream-tracker
+* libcxx ABI Changelog: https://reviews.llvm.org/rL284185
+
+
+
+Library 或執行檔大小改變監控（Cargo Plugin）
+=================================================
+
+參考：
+
+* https://github.com/google/bloaty
+* http://blog.reverberate.org/2016/11/07/introducing-bloaty-mcbloatface.html
