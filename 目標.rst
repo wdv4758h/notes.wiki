@@ -117,3 +117,103 @@ Library 或執行檔大小改變監控（Cargo Plugin）
 
 * https://github.com/google/bloaty
 * http://blog.reverberate.org/2016/11/07/introducing-bloaty-mcbloatface.html
+* binary size change over time: http://zinc.rs/stats/
+
+
+
+JSON 工具
+========================================
+
+功能：
+
+* 用 regex 做過濾
+* 支援 JSON 的變種
+* 和 jq 做效能比較
+
+
+參考：
+
+* https://stedolan.github.io/jq/
+* https://github.com/stedolan/jq/wiki
+* http://jmespath.org/
+
+
+額外：
+
+* 轉成 asm.js 或 WebAssembly 來跑在網頁上
+    - https://jqplay.org/
+
+
+
+HTML 工具
+========================================
+
+參考：
+
+* https://github.com/ericchiang/pup
+
+
+
+RAM disk utils
+========================================
+
+功能：
+
+* 定期寫回硬碟上備份
+* 可忽略特定檔案（.ignore）
+* 壓縮支援
+
+
+參考：
+
+* OverlayFS
+    - https://wiki.archlinux.org/index.php/Overlay_filesystem
+* Firefox/Profile on RAM
+    - https://wiki.archlinux.org/index.php/Firefox/Profile_on_RAM
+* Anything-sync-daemon
+    - https://wiki.archlinux.org/index.php/Anything-sync-daemon
+    - https://github.com/graysky2/anything-sync-daemon
+
+
+
+繁簡轉換
+========================================
+
+參考：
+
+* `新同文堂 <http://tongwen.openfoundry.org/>`_
+
+
+
+Parser Generator
+========================================
+
+來源：
+
+* ABNF
+* EBNF
+* ASDL
+* ANTLR
+    - https://github.com/antlr/grammars-v4
+
+
+功能：
+
+* 產生用 Rust 寫的 Parser
+* 產生效能測試
+* Parser 驗證
+* 產生語言 Bindings
+
+
+參考：
+
+* https://github.com/kevinmehall/rust-peg
+* https://github.com/nikomatsakis/lalrpop
+* https://github.com/ptal/oak
+* https://github.com/Engelberg/instaparse
+* https://github.com/ldthomas/apg-6.3
+* https://github.com/gkellogg/ebnf
+* https://github.com/sylvainhalle/Bullwinkle
+* https://github.com/virtan/bnf-plus-plus
+* `Add a LALR grammar for Rust with testing support <https://github.com/rust-lang/rust/pull/21452>`_
+* `Pygments - pygments/lexers/ <https://bitbucket.org/birkenfeld/pygments-main/src/default/pygments/lexers/>`_
