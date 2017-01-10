@@ -1,0 +1,2 @@
+* Breaking Through the Normalization Barrier: A Self-Interpreter for F-omega: http://compilers.cs.ucla.edu/popl16/
+* Smashing The Stack For Fun And Profit: http://insecure.org/stf/smashstack.html
