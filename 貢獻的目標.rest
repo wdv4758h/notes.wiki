@@ -8,6 +8,7 @@
 * Krita
 * Inkscape
 * GIMP
+* Blender
 * 各種繁體中文相關處
 * CPython
 * Cython
